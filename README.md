@@ -35,13 +35,13 @@ All wallpapers are 3840x2160. They are cut-outs from public-domain and CC0 print
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-lantern-ghost.png" alt="Hokusai's lantern ghost wallpaper"><br><sub>01 Lantern Ghost</sub></td>
-    <td><img src="backgrounds/02-skeleton-spectre.png" alt="Kuniyoshi's skeleton spectre wallpaper"><br><sub>02 Skeleton Spectre</sub></td>
-    <td><img src="backgrounds/03-lantern-cat.png" alt="Kiyochika's lantern cat wallpaper"><br><sub>03 Lantern Cat</sub></td>
+    <td><img src="backgrounds/01-lantern-ghost.webp" alt="Hokusai's lantern ghost wallpaper"><br><sub>01 Lantern Ghost</sub></td>
+    <td><img src="backgrounds/02-skeleton-spectre.webp" alt="Kuniyoshi's skeleton spectre wallpaper"><br><sub>02 Skeleton Spectre</sub></td>
+    <td><img src="backgrounds/03-lantern-cat.webp" alt="Kiyochika's lantern cat wallpaper"><br><sub>03 Lantern Cat</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-moths.png" alt="Kubo Shunman's moths wallpaper"><br><sub>04 Moths</sub></td>
-    <td><img src="backgrounds/05-crow.png" alt="Kyosai's crow wallpaper"><br><sub>05 Crow</sub></td>
+    <td><img src="backgrounds/04-moths.webp" alt="Kubo Shunman's moths wallpaper"><br><sub>04 Moths</sub></td>
+    <td><img src="backgrounds/05-crow.webp" alt="Kyosai's crow wallpaper"><br><sub>05 Crow</sub></td>
     <td></td>
   </tr>
 </table>

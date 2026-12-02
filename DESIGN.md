@@ -91,11 +91,11 @@ passes only through palette colours (nightfall → twilight → wick/koi → lan
 
 | File | Subject | Source |
 |---|---|---|
-| `01-lantern-ghost.png` | Oiwa, the lantern ghost | Katsushika Hokusai, *Hyaku monogatari* (One Hundred Ghost Tales), c. 1831. Rijksmuseum scan, CC0. |
-| `02-skeleton-spectre.png` | The giant skeleton spectre | Utagawa Kuniyoshi, *Takiyasha the Witch and the Skeleton Spectre*, c. 1844. Public domain. The two right-hand panels of the triptych are spliced and the samurai below are faded out. |
-| `03-lantern-cat.png` | A cat tangled in a fallen paper lantern | Kobayashi Kiyochika, *Neko to chōchin* (Cat and Lantern), 1877. Public domain. The lightest note in the set: playful rather than eerie. |
-| `04-moths.png` | Moths drawn to the light | Kubo Shunman, surimono of moths, Metropolitan Museum of Art (DP139026), CC0. Poem calligraphy removed; moths recoloured in lantern tones. |
-| `05-crow.png` | A crow in flight | Kawanabe Kyōsai, *Crow Flying in the Snow*, Metropolitan Museum of Art (DP211822), CC0. The gradient map is inverted so the ink itself glows amber. |
+| `01-lantern-ghost.webp` | Oiwa, the lantern ghost | Katsushika Hokusai, *Hyaku monogatari* (One Hundred Ghost Tales), c. 1831. Rijksmuseum scan, CC0. |
+| `02-skeleton-spectre.webp` | The giant skeleton spectre | Utagawa Kuniyoshi, *Takiyasha the Witch and the Skeleton Spectre*, c. 1844. Public domain. The two right-hand panels of the triptych are spliced and the samurai below are faded out. |
+| `03-lantern-cat.webp` | A cat tangled in a fallen paper lantern | Kobayashi Kiyochika, *Neko to chōchin* (Cat and Lantern), 1877. Public domain. The lightest note in the set: playful rather than eerie. |
+| `04-moths.webp` | Moths drawn to the light | Kubo Shunman, surimono of moths, Metropolitan Museum of Art (DP139026), CC0. Poem calligraphy removed; moths recoloured in lantern tones. |
+| `05-crow.webp` | A crow in flight | Kawanabe Kyōsai, *Crow Flying in the Snow*, Metropolitan Museum of Art (DP211822), CC0. The gradient map is inverted so the ink itself glows amber. |
 
 The scans come from Wikimedia Commons. All are public domain or CC0, so they can
 be redistributed with the theme.
