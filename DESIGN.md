@@ -103,7 +103,7 @@ be redistributed with the theme.
 What makes a wallpaper work here: one large, simple figure that fills the
 screen as a single shape, reading mostly as lantern amber on violet. Busy
 armour, patterned robes, framing devices (storm swirls, round windows) and
-figures cut off by the print edge all weakened earlier candidates. Each
+figures cut off by the print edge do not work. Each
 wallpaper should be a different subject: no second version of the same legend.
 Figures should carry the lantern colours; a figure left as a dark silhouette
 reads as plain dark rather than lit.
@@ -122,8 +122,6 @@ soft-focus ghosts break the set's drawing style.
   menu and launcher select in ink on lit paper (`shell.menu.toml`,
   `shell.launcher.toml`: a glow fill with dusk-indigo text and no frame); the
   bar's attention state uses koi vermilion.
-- **Terminal / Splinterm:** Splinterm reads the theme's `colors.toml` and
-  generated `foot.ini` directly; no separate terminal palette is shipped.
 - **Icons:** Yaru Purple, from the twilight family, so amber stays rare.
 - **Unlock:** `unlock.png` is the lantern ghost cut out on transparency; Plymouth
   draws it on the dusk ground with paper text. `preview-unlock.png` is a mockup
