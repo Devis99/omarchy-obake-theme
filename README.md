@@ -6,8 +6,6 @@ An Omarchy theme named for the obake, the shape-shifting ghosts of Japanese folk
 
 ![Obake Omarchy theme preview](preview.png)
 
-![Obake unlock screen with the lantern ghost](preview-unlock.png)
-
 ## Install
 
 ```bash
@@ -17,10 +15,8 @@ omarchy theme install https://github.com/Devis99/omarchy-obake-theme
 ## What's Included
 
 - Core Omarchy theme colors: lantern amber on the focused window, and menus that select in ink on lit paper.
-- Plymouth unlock artwork with the lantern ghost.
 - Extra app themes for GTK, Vencord (Midnight), Cava, Zen, Zed, btop and cliamp.
-- Yaru Purple icons.
-- A 5-wallpaper set in `backgrounds/`, sources listed in `backgrounds/SOURCES.md`.
+- A 5-wallpaper set in `backgrounds/`, sources listed in `SOURCES.md`.
 - A Base24 palette export in `obake-base24.yaml`.
 
 ## Palette

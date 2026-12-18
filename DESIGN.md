@@ -122,10 +122,6 @@ soft-focus ghosts break the set's drawing style.
   menu and launcher select in ink on lit paper (`shell.menu.toml`,
   `shell.launcher.toml`: a glow fill with dusk-indigo text and no frame); the
   bar's attention state uses koi vermilion.
-- **Icons:** Yaru Purple, from the twilight family, so amber stays rare.
-- **Unlock:** `unlock.png` is the lantern ghost cut out on transparency; Plymouth
-  draws it on the dusk ground with paper text. `preview-unlock.png` is a mockup
-  of that screen for the switcher.
 - **GTK:** the standard Omarchy GTK layout with the terminal palette; hover and
   selection stay quiet (twilight violet), with no amber washes.
 - **Zen:** the same roles as `colors.toml`; surfaces step through the dusk ramp
