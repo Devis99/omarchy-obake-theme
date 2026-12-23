@@ -36,3 +36,21 @@ bright_magenta       = "#dcbbdd"  # robe_hi
 
 # Unfocused windows sit back in the haze instead of Omarchy's neutral grey default.
 hyprland_inactive_border = "rgba(2b2a4899)"  # haze
+
+# ANSI terminal colors
+color0 = "#1d1c3a"
+color1 = "#f56d2a"
+color2 = "#c0abe7"
+color3 = "#ffc36a"
+color4 = "#9797d3"
+color5 = "#c098c2"
+color6 = "#cfccf1"
+color7 = "#e3c697"
+color8 = "#9d9ab9"
+color9 = "#faa684"
+color10 = "#daccf7"
+color11 = "#fedca7"
+color12 = "#b8b8ea"
+color13 = "#dcbbdd"
+color14 = "#e3e2f8"
+color15 = "#f9e5c3"
