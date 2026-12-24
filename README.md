@@ -1,5 +1,7 @@
 # Obake Omarchy Theme
 
+[![Devis99 on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/artists/Devis99)
+
 An Omarchy theme named for the obake, the shape-shifting ghosts of Japanese folklore: paper lanterns over a koi pond at dusk, haunted by the ghosts of Edo-period woodblock prints. Dusk-indigo surfaces, lantern-lit paper text and a single lantern-amber accent carry the desktop, while each wallpaper is one figure from a public-domain print glowing out of the evening sky.
 
 ## Preview
